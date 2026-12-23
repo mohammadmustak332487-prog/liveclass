@@ -1,1 +1,272 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact Us | StudyLive</title><style>*{box-sizing:border-box}body{margin:0;background:#07111f;color:#f4f7ff;font:16px Arial,sans-serif;line-height:1.7}.wrap{max-width:900px;margin:auto;padding:24px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0 26px}.brand{font-size:22px;font-weight:800;color:#8fc5ff}.nav a,.btn{color:#dceaff;text-decoration:none;margin-left:14px}.panel{background:#101e33;border:1px solid #263b58;border-radius:20px;padding:26px;margin:12px 0;box-shadow:0 12px 35px #0004}.muted{color:#aabbd2}.btn{display:inline-block;background:#1d65b7;padding:10px 16px;border-radius:10px;margin:8px 8px 0 0}.avatar{width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid #8fc5ff;background:#1c2b40}.grid{display:flex;gap:24px;align-items:center;flex-wrap:wrap}h1{font-size:34px;margin:5px 0 12px}h2{margin-top:0;color:#9bcaff}a{color:#9bcaff}footer{color:#8295ae;text-align:center;padding:28px 0}</style></head><body><main class="wrap"><div class="nav"><div class="brand">📚 StudyLive</div><div><a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></div></div><section class="panel"><h1>Contact Us</h1><p class="muted">Need help with enrollment, courses, live classes, payments, or study materials? Get in touch.</p><h2>Contact Details</h2><p><strong>Email:</strong> <a href="mailto:mohammadmustak332487@gmail.com">mohammadmustak332487@gmail.com</a></p><p><strong>Phone:</strong> <a href="tel:+917870913905">+91 78709 13905</a></p><p><strong>WhatsApp:</strong> <a href="https://wa.me/917870913905" target="_blank" rel="noopener">Chat on WhatsApp</a></p><p class="muted">When contacting support, mention your name and course. Never share your password or OTP.</p><a class="btn" href="https://wa.me/917870913905" target="_blank" rel="noopener">Message on WhatsApp</a><a class="btn" href="mailto:mohammadmustak332487@gmail.com">Send Email</a></section><footer>© 2026 StudyLive</footer></main></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Us | StudyLive</title>
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+--gold:#c49a28;
+--light-gold:#f4d77c;
+--dark-gold:#8a6810;
+}
+
+body{
+margin:0;
+background:linear-gradient(135deg,#fff,#fff9e9,#f8f1dc);
+color:#29251b;
+font:16px Arial,sans-serif;
+line-height:1.7;
+overflow-x:hidden;
+perspective:1000px;
+}
+
+.wrap{
+max-width:900px;
+margin:auto;
+padding:24px;
+position:relative;
+z-index:2;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+flex-wrap:wrap;
+padding:12px 0 26px;
+animation:slideDown 1s ease both;
+}
+
+.brand{
+font-size:22px;
+font-weight:800;
+color:var(--dark-gold);
+text-shadow:0 3px 8px #d4af3755;
+}
+
+.nav a,.btn{
+color:var(--dark-gold);
+text-decoration:none;
+margin-left:14px;
+transition:.3s;
+}
+
+.nav a:hover{
+color:#d4af37;
+text-shadow:0 0 12px #d4af37;
+}
+
+.panel{
+background:linear-gradient(145deg,#fff,#fffdf5,#fff8df);
+border:1px solid #e6d39b;
+border-radius:22px;
+padding:26px;
+margin:12px 0;
+box-shadow:
+0 15px 35px #b8860b20,
+inset 0 1px 2px #ffffff;
+transform-style:preserve-3d;
+animation:cardEnter 1.2s cubic-bezier(.2,.8,.2,1) both;
+transition:transform .25s ease,box-shadow .3s ease;
+position:relative;
+overflow:hidden;
+}
+
+.panel::before{
+content:"";
+position:absolute;
+top:-100%;
+left:-50%;
+width:50%;
+height:300%;
+background:linear-gradient(90deg,transparent,#ffffff99,transparent);
+transform:rotate(25deg);
+animation:shine 6s infinite;
+pointer-events:none;
+}
+
+.panel:hover{
+transform:rotateX(2deg) rotateY(-2deg) translateY(-5px);
+box-shadow:0 25px 50px #b8860b35;
+}
+
+.muted{color:#81765c}
+
+.btn{
+display:inline-block;
+background:linear-gradient(135deg,#e7c65d,#b8860b,#d4af37);
+color:#fff;
+padding:10px 16px;
+border-radius:10px;
+margin:8px 8px 0 0;
+box-shadow:0 5px 0 #88620d,0 10px 20px #b8860b35;
+transition:all .3s ease;
+transform:translateZ(20px);
+}
+
+.btn:hover{
+transform:translateY(-4px) translateZ(25px);
+box-shadow:0 9px 0 #88620d,0 16px 25px #b8860b45;
+}
+
+.avatar{
+width:150px;
+height:150px;
+object-fit:cover;
+border-radius:50%;
+border:3px solid #d4af37;
+background:#fff;
+}
+
+.grid{
+display:flex;
+gap:24px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+h1{
+font-size:34px;
+margin:5px 0 12px;
+color:#a77b13;
+text-shadow:0 3px 10px #d4af3733;
+transform:translateZ(25px);
+}
+
+h2{
+margin-top:0;
+color:#b8860b;
+}
+
+a{color:#a77b13}
+
+footer{
+color:#9a895f;
+text-align:center;
+padding:28px 0;
+animation:fadeIn 2s ease both;
+}
+
+/* Floating golden particles */
+
+.particle{
+position:fixed;
+width:7px;
+height:7px;
+background:#d4af37;
+border-radius:50%;
+opacity:.5;
+box-shadow:0 0 12px #d4af37;
+pointer-events:none;
+z-index:1;
+animation:float 8s infinite ease-in-out;
+}
+
+.p1{top:18%;left:8%;animation-delay:0s}
+.p2{top:35%;right:10%;animation-delay:2s}
+.p3{top:70%;left:15%;animation-delay:4s}
+.p4{top:85%;right:18%;animation-delay:1s}
+.p5{top:55%;left:50%;animation-delay:3s}
+
+@keyframes float{
+0%,100%{transform:translateY(0) scale(1);opacity:.25}
+50%{transform:translateY(-45px) scale(1.7);opacity:.8}
+}
+
+@keyframes cardEnter{
+from{opacity:0;transform:translateY(45px) rotateX(12deg) scale(.96)}
+to{opacity:1;transform:translateY(0) rotateX(0) scale(1)}
+}
+
+@keyframes slideDown{
+from{opacity:0;transform:translateY(-25px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+@keyframes shine{
+0%{left:-100%}
+35%,100%{left:150%}
+}
+
+@media(max-width:600px){
+.wrap{padding:16px}
+.nav{gap:8px}
+.nav a{margin-left:8px;font-size:14px}
+h1{font-size:29px}
+.panel{padding:21px}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{
+animation:none!important;
+transition:none!important;
+scroll-behavior:auto!important;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="particle p1"></div>
+<div class="particle p2"></div>
+<div class="particle p3"></div>
+<div class="particle p4"></div>
+<div class="particle p5"></div>
+
+<main class="wrap">
+
+<div class="nav">
+<div class="brand">📚 StudyLive</div>
+<div>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+</div>
+</div>
+
+<section class="panel">
+
+<h1>Contact Us</h1>
+
+<p class="muted">Need help with enrollment, courses, live classes, payments, or study materials? Get in touch.</p>
+
+<h2>Contact Details</h2>
+
+<p><strong>Email:</strong>
+<a href="mailto:mohammadmustak332487@gmail.com">mohammadmustak332487@gmail.com</a>
+</p>
+
+<p><strong>Phone:</strong>
+<a href="tel:+917870913905">+91 78709 13905</a>
+</p>
+
+<p><strong>WhatsApp:</strong>
+<a href="https://wa.me/917870913905" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</p>
+
+<p class="muted">When contacting support, mention your name and course. Never share your password or OTP.</p>
+
+<a class="btn" href="https://wa.me/917870913905" target="_blank" rel="noopener">Message on WhatsApp</a>
+
+<a class="btn" href="mailto:mohammadmustak332487@gmail.com">Send Email</a>
+
+</section>
+
+<footer>© 2026 StudyLive</footer>
+
+</main>
+
+</body>
+</html>
