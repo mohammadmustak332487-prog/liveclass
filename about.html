@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | StudyLive</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #07111f;
+      color: #eef4ff;
+      line-height: 1.7;
+    }
+    header {
+      padding: 18px 7%;
+      background: #0d1b2d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header a { color: #fff; text-decoration: none; margin: 8px; }
+    .hero { text-align: center; padding: 55px 20px 30px; }
+    .hero h1 { color: #55c7ff; font-size: 38px; }
+    .container { max-width: 950px; margin: auto; padding: 20px; }
+    .card {
+      background: #102238;
+      border: 1px solid #203b58;
+      border-radius: 16px;
+      padding: 25px;
+      margin: 20px 0;
+    }
+    .founder {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .founder img {
+      width: 190px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 2px solid #55c7ff;
+    }
+    h2 { color: #55c7ff; }
+    footer { text-align: center; padding: 25px; color: #9eb2c9; }
+    @media(max-width:600px) {
+      .founder { justify-content: center; text-align: center; }
+      .hero h1 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <strong>StudyLive</strong>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>About StudyLive</h1>
+  <p>Learn • Grow • Achieve</p>
+</section>
+
+<main class="container">
+  <section class="card">
+    <h2>Who We Are</h2>
+    <p>
+      StudyLive is an online learning platform created to make education
+      more accessible, interactive and meaningful. Our aim is to provide
+      students with useful learning resources and a better digital learning
+      experience.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Meet the Founder</h2>
+    <div class="founder">
+      <img src="mustak.jpg" alt="Mohammad Mustak Ansari">
+      <div>
+        <h2>Mohammad Mustak Ansari</h2>
+        <p><strong>Founder & Creator of StudyLive</strong></p>
+        <p>
+          I am pursuing a Diploma in Electronics Engineering at Jamia
+          and currently studying in the second year.
+        </p>
+        <p>
+          I completed my previous schooling at Kendriya Vidyalaya, Mashrak.
+          I am interested in electronics, technology and digital innovation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>My Journey</h2>
+    <p>
+      My journey is about learning electronics, website development and
+      digital tools. I believe in learning by doing and turning ideas into
+      practical projects. StudyLive is one step in that journey.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Our Mission & Vision</h2>
+    <p>
+      Our mission is to make useful learning resources accessible to students
+      and support an engaging online learning environment.
+    </p>
+    <p>
+      Our vision is to build a helpful platform where students can learn,
+      grow their knowledge and move towards their goals.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>What StudyLive Offers</h2>
+    <ul>
+      <li>Live Classes</li>
+      <li>Study Materials</li>
+      <li>Video Lectures</li>
+      <li>Student Support</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Building a Better Learning Future.<br>
+  © StudyLive
+</footer>
+
+</body>
+</html>
