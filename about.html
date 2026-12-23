@@ -439,6 +439,50 @@ footer p {
     font-size: 10px;
   }
 }
+  /* TEXT OVERLAP FIX */
+* {
+  box-sizing: border-box;
+}
+
+.founder-card {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.founder-info {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.founder-info h2,
+.founder-info h4,
+.founder-info p,
+.edu-item strong,
+.edu-item span {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  line-height: 1.8;
+}
+
+.cards,
+.info-card {
+  min-width: 0;
+}
+
+.info-card h3,
+.info-card p {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 750px) {
+  .founder-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .founder-info {
+    width: 100%;
+  }
+}
 </style>
 </head>
 
