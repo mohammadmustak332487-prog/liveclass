@@ -446,6 +446,15 @@ footer{text-align:center;padding:20px;color:#64748b;font-size:13px}
 <div class="home-tile" onclick="showAdminSection('locationsPlaceholder');loadAdminLocations()"><div class="tile-icon">📍</div><h3>Student Location</h3></div>
 <div class="home-tile" onclick="showAdminSection('detailsPlaceholder')"><div class="tile-icon">🪪</div><h3>Student Details</h3></div>
 <div class="home-tile" onclick="showAdminSection('loginStudentsSection');loadLoggedInStudents()"><div class="tile-icon">🟢</div><h3>Login Student</h3></div>
+ <div class="home-tile" onclick="openInfo('About Us')">
+  <div class="tile-icon">ℹ️</div>
+  <h3>About Us</h3>
+</div>
+
+<div class="home-tile" onclick="openInfo('Contact Us')">
+  <div class="tile-icon">📞</div>
+  <h3>Contact Us</h3>
+</div>
 </div>
 <div class="section admin-section" id="createCourseSection">
 <h3>📚 Create New Course</h3>
@@ -524,6 +533,15 @@ footer{text-align:center;padding:20px;color:#64748b;font-size:13px}
       <div class="class-feature" onclick="studentClassFeature('Recorded Videos','Class recorded videos will appear here after the Admin uploads them.')"><div class="tile-icon">🎥</div><h3>Recorded Videos</h3></div>
       <div class="class-feature" onclick="openStudentMessages()"><div class="tile-icon">💬</div><h3>Message Admin</h3></div>
       <div class="class-feature" onclick="studentClassFeature('My Details','Your account and enrollment details for this class will be shown here.')"><div class="tile-icon">🪪</div><h3>My Details</h3></div>
+     <div class="home-tile" onclick="openInfo('About Us')">
+  <div class="tile-icon">ℹ️</div>
+  <h3>About Us</h3>
+</div>
+
+<div class="home-tile" onclick="openInfo('Contact Us')">
+  <div class="tile-icon">📞</div>
+  <h3>Contact Us</h3>
+</div>
     </div>
   </div>
   <div class="section hidden" id="studentClassFeaturePanel"><div class="page-title"><h3 id="studentClassFeatureTitle">Feature</h3><button class="secondary" onclick="document.getElementById('studentClassFeaturePanel').classList.add('hidden')">Close</button></div><div id="studentClassFeatureText"></div></div>
