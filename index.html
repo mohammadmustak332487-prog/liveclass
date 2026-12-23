@@ -566,16 +566,8 @@ let infoReturnPage="landingPage";
 
 function enterLogin(){showOnly("authBox");document.getElementById("email")?.focus();}
 function openInfo(which){
- const pages=["landingPage","studentDashboard","adminHome","adminDashboard","classAdminView","studentClassView"];
- const current=pages.find(id=>{const el=document.getElementById(id);return el && !el.classList.contains("hidden");});
- if(current) infoReturnPage=current;
- const about=which==="About Us";
- document.getElementById("infoPageTitle").textContent=about?"About Us":"Contact Us";
- document.getElementById("aboutInfoContent").classList.toggle("hidden",!about);
- document.getElementById("contactInfoContent").classList.toggle("hidden",about);
- showOnly("infoPage");
- try{history.pushState({studyliveInfo:true},"",about?"#about-us":"#contact-us");}catch(e){}
- window.scrollTo({top:0,behavior:"auto"});
+ const about = which === "About Us";
+ window.location.href = about ? "about.html" : "contact.html";
 }
 window.addEventListener("popstate",function(){
  const info=document.getElementById("infoPage");
