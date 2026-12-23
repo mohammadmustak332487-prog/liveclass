@@ -483,6 +483,15 @@ footer{text-align:center;padding:20px;color:#64748b;font-size:13px}
 <div class="section admin-section" id="locationsPlaceholder"><h3>📍 Shared Student Locations</h3><p class="muted">Only locations students choose to share appear here.</p><button class="secondary" onclick="loadAdminLocations()">Refresh Locations</button><div id="adminLocationsList">Open this section to load locations.</div></div>
 <div class="section admin-section" id="detailsPlaceholder"><h3>🪪 Student Details</h3><p>Open Students Management and tap a student's name to view their details.</p></div>
 <div class="section admin-section" id="loginStudentsSection"><h3>🟢 Registered Students</h3><p class="muted">All student profiles, whether currently online or offline.</p><button class="secondary" onclick="loadLoggedInStudents()">Refresh</button><div id="loggedInStudentsList">Loading students...</div></div>
+ <div class="home-tile" onclick="openInfo('About Us')">
+  <div class="tile-icon">ℹ️</div>
+  <h3>About Us</h3>
+</div>
+
+<div class="home-tile" onclick="openInfo('Contact Us')">
+  <div class="tile-icon">📞</div>
+  <h3>Contact Us</h3>
+</div>
 <button class="logout" onclick="logout()">Logout</button>
 </div>
 
@@ -501,6 +510,15 @@ footer{text-align:center;padding:20px;color:#64748b;font-size:13px}
       <div class="class-feature" onclick="openClassFeature('Student Details','Select a student in this class to view their profile and enrollment details.')"><div class="tile-icon">🪪</div><h3>Student Details</h3></div>
       <div class="class-feature" onclick="openClassPanel('classLoginStudentsPanel');loadClassLoginStudents()"><div class="tile-icon">🟢</div><h3>Login Students</h3></div>
       <div class="class-feature" onclick="openClassPanel('classPendingEnrollPanel');loadClassPendingEnrollments()"><div class="tile-icon">⏳</div><h3>Pending Enrollment</h3></div>
+   <div class="home-tile" onclick="openInfo('About Us')">
+  <div class="tile-icon">ℹ️</div>
+  <h3>About Us</h3>
+</div>
+
+<div class="home-tile" onclick="openInfo('Contact Us')">
+  <div class="tile-icon">📞</div>
+  <h3>Contact Us</h3>
+</div>
     </div>
   </div>
   <div class="section hidden" id="classFeaturePanel"><div class="page-title"><h3 id="classFeatureTitle">Feature</h3><button class="secondary" onclick="document.getElementById('classFeaturePanel').classList.add('hidden')">Close</button></div><div id="classFeatureText"></div><p class="muted">Selected class: <b id="classFeatureClassName"></b></p></div>
@@ -524,6 +542,15 @@ footer{text-align:center;padding:20px;color:#64748b;font-size:13px}
       <div class="class-feature" onclick="studentClassFeature('Recorded Videos','Class recorded videos will appear here after the Admin uploads them.')"><div class="tile-icon">🎥</div><h3>Recorded Videos</h3></div>
       <div class="class-feature" onclick="openStudentMessages()"><div class="tile-icon">💬</div><h3>Message Admin</h3></div>
       <div class="class-feature" onclick="studentClassFeature('My Details','Your account and enrollment details for this class will be shown here.')"><div class="tile-icon">🪪</div><h3>My Details</h3></div>
+     <div class="home-tile" onclick="openInfo('About Us')">
+  <div class="tile-icon">ℹ️</div>
+  <h3>About Us</h3>
+</div>
+
+<div class="home-tile" onclick="openInfo('Contact Us')">
+  <div class="tile-icon">📞</div>
+  <h3>Contact Us</h3>
+</div>
     </div>
   </div>
   <div class="section hidden" id="studentClassFeaturePanel"><div class="page-title"><h3 id="studentClassFeatureTitle">Feature</h3><button class="secondary" onclick="document.getElementById('studentClassFeaturePanel').classList.add('hidden')">Close</button></div><div id="studentClassFeatureText"></div></div>
